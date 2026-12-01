@@ -1,0 +1,3 @@
+VAR_GC                  Function to test whether parameters of two
+                        VAR(1) models are different
+mlVAR_GC                Testing Group Differences in mlVAR

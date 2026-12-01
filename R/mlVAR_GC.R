@@ -508,11 +508,19 @@ mlVAR_GC <- function(data, # data including both groups
                                   "Contemp_fixed" = m_pval_gam_fixed,
                                   "Contemp_random" = m_pval_gam_RE_sd,
                                   "Between" = m_pval_btw),
-                    "SampDist" = list("Lagged_fixed" = a_phi_fixed_raw,
-                                      "Lagged_random" = a_phi_RE_sd_raw,
-                                      "Contemp_fixed" = a_gam_fixed_raw,
-                                      "Contemp_random" = a_gam_RE_sd_raw,
-                                      "Between" = a_between_raw),
+                    # Sampling distributions of the permutation test
+                    # statistics (Group 1 - Group 2): p x p x nP arrays.
+                    "SampDist" = list("Lagged_fixed" = a_phi_fixed,
+                                      "Lagged_random" = a_phi_RE_sd,
+                                      "Contemp_fixed" = a_gam_fixed,
+                                      "Contemp_random" = a_gam_RE_sd,
+                                      "Between" = a_between),
+                    # Raw estimates for both groups: p x p x nP x 2 arrays.
+                    "SampDistRaw" = list("Lagged_fixed" = a_phi_fixed_raw,
+                                         "Lagged_random" = a_phi_RE_sd_raw,
+                                         "Contemp_fixed" = a_gam_fixed_raw,
+                                         "Contemp_random" = a_gam_RE_sd_raw,
+                                         "Between" = a_between_raw),
                     "Models" = l_out_ret,
                     "EmpModels" = l_out_emp,
                     "Runtime_min" = runtime / 60)
@@ -599,7 +607,6 @@ mlVAR_GC <- function(data, # data including both groups
   return(outlist)
 
 } # eoF
-
 
 
 

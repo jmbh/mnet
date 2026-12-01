@@ -1,0 +1,93 @@
+* using log directory '/Users/jona/Library/CloudStorage/Dropbox/MyData/Work/Software/mnet/..Rcheck'
+* using R version 4.6.1 (2026-06-24)
+* using platform: aarch64-apple-darwin23
+* R was compiled by
+    Apple clang version 17.0.0 (clang-1700.3.19.1)
+    GNU Fortran (GCC) 14.2.0
+* running under: macOS Sonoma 14.3
+* using session charset: ASCII
+* current time: 2026-12-01 15:10:38 UTC
+* using option '--as-cran'
+* checking for file './DESCRIPTION' ... OK
+* checking extension type ... Package
+* this is package 'mnet' version '0.1.5'
+* package encoding: UTF-8
+* checking CRAN incoming feasibility ... NOTE
+Maintainer: 'Jonas Haslbeck <jonashaslbeck@protonmail.com>'
+
+Package has a VignetteBuilder field but no prebuilt vignette index.
+
+The build time stamp is missing.
+* checking package namespace information ... OK
+* checking package dependencies ... OK
+* checking if this is a source package ... OK
+* checking if there is a namespace ... OK
+* checking for executable files ... OK
+* checking for hidden files and directories ... NOTE
+Found the following hidden files and directories:
+  .DS_Store
+  .RData
+  .RDataTmp
+  .RDataTmp1
+  .Rhistory
+  .Rproj.user/.DS_Store
+  .git/.DS_Store
+  .gitignore
+  vignettes/.gitignore
+  ..Rcheck
+  .Rproj.user
+  .git
+These were most likely included in error. See section 'Package
+structure' in the 'Writing R Extensions' manual.
+
+CRAN-pack does not know about
+  .DS_Store
+  .RData
+  .RDataTmp
+  .RDataTmp1
+  .Rproj.user/.DS_Store
+  .git/.DS_Store
+  ..Rcheck
+  .git
+* checking for portable file names ... WARNING
+Found the following files with non-portable file names:
+  ..Rcheck/00check (jonas haslbeck's conflicted copy 2026-12-01).log
+  .Rproj.user/AA2C69DC/pcs/windowlayoutstate (jonas haslbeck's conflicted copy 2026-12-01).pper
+These are not fully portable file names.
+See section 'Package structure' in the 'Writing R Extensions' manual.
+ ERROR
+Found the following non-portable file paths:
+  mnet/.git/refs/codex/turn-diffs/checkpoints/05473401dc85bb8669d004188d7bd8c2fe6e60e8f0a678ce34d22938be433fd1/7c5c57f5eebf735282b2e5a0d4ff87cdab8565ad9dc4ff6202b22b2f5e5443e0/1796137774334/c63ddc65-99ad-46bf-b069-ed18e3f4fdc5
+  mnet/.git/refs/codex/turn-diffs/checkpoints/05473401dc85bb8669d004188d7bd8c2fe6e60e8f0a678ce34d22938be433fd1/7c5c57f5eebf735282b2e5a0d4ff87cdab8565ad9dc4ff6202b22b2f5e5443e0/1796137774334
+
+Tarballs are only required to store paths of up to 100 bytes and cannot
+store those of more than 256 bytes, with restrictions including to 100
+bytes for the final component.
+See section 'Package structure' in the 'Writing R Extensions' manual.
+* checking for sufficient/correct file permissions ... OK
+* checking serialization versions ... WARNING
+Found file(s) with version 3 serialization:
+  '.RData' 'data/ExampleData.RData' 'data/dataKoval13.RData'
+Such files are only readable in R >= 3.5.0.
+Recreate them with R < 3.5.0 or save(version = 2) or saveRDS(version =
+2) as appropriate
+* checking whether package 'mnet' can be installed ... OK
+* checking installed package size ... OK
+* checking package directory ... OK
+* checking for future file timestamps ... OK
+* checking DESCRIPTION meta-information ... WARNING
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+ ERROR
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+* DONE
+Status: 2 ERRORs, 3 WARNINGs, 2 NOTEs

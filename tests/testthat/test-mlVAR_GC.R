@@ -14,6 +14,7 @@ test_that("mlVAR Perm Test check: P-values", {
 
   # Check whether group difference is the same
   expect_equal(out$Pval$Lagged_fixed[1,2],  0)
+  expect_equal(dim(out$SampDist$Lagged_fixed), c(3L, 3L, 5L))
+  expect_equal(dim(out$SampDistRaw$Lagged_fixed), c(3L, 3L, 5L, 2L))
 
 })
-
